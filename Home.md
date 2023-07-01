@@ -1,1 +1,4 @@
-Welcome to the workflow-templates wiki!
+# Home
+
+1. [Configuration](Configuration)
+    1. [Settings](Configuration#settings)
